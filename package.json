@@ -1,0 +1,19 @@
+{
+  "name": "hordes-and-honor-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Bywa Studios",
+  "license": "ISC",
+  "dependencies": {
+    "peer": "^1.0.2",
+    "ws": "^8.23.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
